@@ -6,6 +6,24 @@ body {
 
 }
 
+.timer{
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #e49f45;
+    font-weight: bold;
+    border-radius: 50%;
+    margin-left: 12cm;    
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 5px solid #e49f45;
+  
+    background-color: #fff;
+    
+
+}
 h1 {
     color: rgb(9, 46, 209);
     font-family: verdana;
@@ -32,7 +50,7 @@ button {
 }
 
 .cuerpo,
-.restart_button {
+.restart_button{
     margin: auto;
     width: 50%;
     padding: 10px;
